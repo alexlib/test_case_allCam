@@ -1,0 +1,222 @@
+num_cams: 4
+plugins:
+  selected_tracking: default
+  selected_detection: default
+  selected_correspondence: default
+cal_ori:
+  chfield: 0
+  fixp_name: cal/target_on_largepart.txt
+  img_cal_name:
+  - cal/cam1.tif
+  - cal/cam2.tif
+  - cal/cam3.tif
+  - cal/cam4.tif
+  img_ori:
+  - cal/cam1.tif.ori
+  - cal/cam2.tif.ori
+  - cal/cam3.tif.ori
+  - cal/cam4.tif.ori
+  pair_flag: false
+  tiff_flag: true
+  cal_splitter: false
+criteria:
+  X_lay:
+  - -35
+  - 35
+  Zmax_lay:
+  - 20
+  - 20
+  Zmin_lay:
+  - -20
+  - -20
+  cn: 0.02
+  cnx: 0.02
+  cny: 0.02
+  corrmin: 33.0
+  csumg: 0.02
+  eps0: 0.03
+detect_plate:
+  gvth_1: 15
+  gvth_2: 12
+  gvth_3: 10
+  gvth_4: 10
+  max_npix: 1600
+  max_npix_x: 50
+  max_npix_y: 50
+  min_npix: 30
+  min_npix_x: 8
+  min_npix_y: 8
+  size_cross: 3
+  sum_grey: 40
+  tol_dis: 200
+dumbbell:
+  dumbbell_eps: 3.0
+  dumbbell_gradient_descent: 0.05
+  dumbbell_niter: 500
+  dumbbell_penalty_weight: 1.0
+  dumbbell_scale: 25.0
+  dumbbell_step: 1
+examine:
+  Combine_Flag: false
+  Examine_Flag: false
+man_ori:
+  nr:
+  - 163
+  - 253
+  - 346
+  - 407
+  - 217
+  - 176
+  - 400
+  - 384
+  - 215
+  - 199
+  - 397
+  - 381
+  - 193
+  - 228
+  - 374
+  - 384
+multi_planes:
+  n_planes: 3
+  plane_name:
+  - img/calib_a_cam
+  - img/calib_b_cam
+  - img/calib_c_cam
+orient:
+  cc: 0
+  interf: 0
+  k1: 0
+  k2: 0
+  k3: 0
+  p1: 0
+  p2: 0
+  pnfo: 0
+  scale: 0
+  shear: 0
+  xh: 0
+  yh: 0
+pft_version: {}
+ptv:
+  allcam_flag: true
+  chfield: 0
+  hp_flag: true
+  img_cal:
+  - cal/cam1.tif
+  - cal/cam2.tif
+  - cal/cam3.tif
+  - cal/cam4.tif
+  img_name:
+  - img/cam1.152934
+  - img/cam2.152934
+  - img/cam3.152934
+  - img/cam4.152934
+  imx: 2048
+  imy: 1536
+  mmp_d: 8.8
+  mmp_n1: 1.0
+  mmp_n2: 1.49
+  mmp_n3: 1.33
+  pix_x: 0.00345
+  pix_y: 0.00345
+  tiff_flag: true
+  splitter: false
+sequence:
+  base_name:
+  - img/cam1.%d
+  - img/cam2.%d
+  - img/cam3.%d
+  - img/cam4.%d
+  first: 152934
+  last: 152938
+shaking:
+  shaking_first_frame: 10000
+  shaking_last_frame: 10004
+  shaking_max_num_frames: 5
+  shaking_max_num_points: 10
+sortgrid:
+  radius: 20
+targ_rec:
+  cr_sz: 2
+  disco: 20
+  gvthres:
+  - 5
+  - 5
+  - 5
+  - 5
+  nnmax: 10000
+  nnmin: 10
+  nxmax: 100
+  nxmin: 5
+  nymax: 100
+  nymin: 5
+  sumg_min: 20
+track:
+  angle: 120.0
+  dacc: 0.4
+  dvxmax: 0.8
+  dvxmin: -0.8
+  dvymax: 0.8
+  dvymin: -0.8
+  dvzmax: 0.8
+  dvzmin: -0.8
+  flagNewParticles: true
+  track_mode: 0
+man_ori_coordinates:
+  camera_0:
+    point_1:
+      x: 102.0
+      y: 39.0
+    point_2:
+      x: 2029.0
+      y: 136.0
+    point_3:
+      x: 115.0
+      y: 1275.0
+    point_4:
+      x: 1874.0
+      y: 1407.0
+  camera_1:
+    point_1:
+      x: 43.0
+      y: 30.0
+    point_2:
+      x: 1958.0
+      y: 34.0
+    point_3:
+      x: 39.0
+      y: 1393.0
+    point_4:
+      x: 1988.0
+      y: 1512.0
+  camera_2:
+    point_1:
+      x: 83.0
+      y: 36.0
+    point_2:
+      x: 1917.0
+      y: 25.0
+    point_3:
+      x: 59.0
+      y: 1501.0
+    point_4:
+      x: 1953.0
+      y: 1457.0
+  camera_3:
+    point_1:
+      x: 154.0
+      y: 18.0
+    point_2:
+      x: 2004.0
+      y: 76.0
+    point_3:
+      x: 87.0
+      y: 1456.0
+    point_4:
+      x: 1981.0
+      y: 1349.0
+masking:
+  mask_flag: false
+  mask_base_name: ''
+output:
+  store: res/run.zarr
